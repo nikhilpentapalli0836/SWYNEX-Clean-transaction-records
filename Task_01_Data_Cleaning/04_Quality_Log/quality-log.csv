@@ -1,0 +1,10 @@
+﻿Metric,Record_Count
+Original records,525
+Exact duplicates removed,25
+Records after deduplication,500
+Invalid dates only,9
+Missing prices only,7
+Both issues,1
+Quarantined records,17
+Accepted records,483
+Reconciliation difference,0
